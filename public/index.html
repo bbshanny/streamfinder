@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StreamFinder</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="layout">
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+          StreamFinder
+        </div>
+        <span class="badge-us">US only</span>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="search-section">
+        <div class="search-row">
+          <input type="text" id="query" placeholder="Search movies &amp; TV shows…" autocomplete="off" />
+          <button id="searchBtn" onclick="doSearch()">Search</button>
+        </div>
+
+        <div class="filters">
+          <div class="filter-block">
+            <p class="filter-label">My subscriptions <span id="subsSavedNote" class="filter-hint">— tap to select</span></p>
+            <div class="chip-grid" id="subsGrid"></div>
+          </div>
+          <div class="filter-block">
+            <p class="filter-label">Genre <span class="filter-hint">— optional</span></p>
+            <div class="chip-grid" id="genreGrid"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-section">
+        <p id="resultCount" class="result-count" style="display:none"></p>
+        <div id="results">
+          <div class="splash">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <p>Search for any movie or show to find where to stream it in the US.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
